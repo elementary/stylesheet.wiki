@@ -2,15 +2,9 @@ There are a few elementary-specific style elements. They are as follows:
 
 ## gtk-widgets.css
 
-`.card`: Used in Mail for messages and soon in Videos for poster images
-
-`.card.collapsed`: A way to indicate that a card is in a collapsed stated such as in Mail messages
-
 `.content-view` [DEPRECATED]: "light" app areas; overriding a grey background color. Should no longer be necessary in this stylesheet
 
 `.overlay-bar`: Overlay statusbar as seen in Files.
-
-`.rounded`: Only applies to Gtk.Window. Used to give windows rounded bottom corners. This **does not** crop/mask window contents
 
 `.secondary-toolbar`: Used in Midori's Bookmarks bar.
 
@@ -22,6 +16,10 @@ There are a few elementary-specific style elements. They are as follows:
 
 `.back-button`: Shaped back buttons as seen in Switchboard
 
+`.card`: Used in Mail for messages and soon in Videos for poster images
+
+`.card.collapsed`: A way to indicate that a card is in a collapsed stated such as in Mail messages
+
 `.category-label` [DEPRECATED] Please use ".h4"
 
 `.h1`: Large primary text as seen in Welcome
@@ -31,6 +29,8 @@ There are a few elementary-specific style elements. They are as follows:
 `.h3`: Small primary text as seen in dialogs
 
 `.h4`: Typically used for category labels
+
+`.rounded`: Only applies to Gtk.Window. Used to give windows rounded bottom corners. This **does not** crop/mask window contents
 
 `.seek-bar`: Used for media playback position controls
 
