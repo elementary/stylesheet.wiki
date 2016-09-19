@@ -2,9 +2,15 @@ There are a few elementary-specific style elements. They are as follows:
 
 ## gtk-widgets.css
 
+`.card`: Used in Mail for messages and soon in Videos for poster images
+
+`.card.collapsed`: A way to indicate that a card is in a collapsed stated such as in Mail messages
+
 `.content-view` [DEPRECATED]: "light" app areas; overriding a grey background color. Should no longer be necessary in this stylesheet
 
 `.overlay-bar`: Overlay statusbar as seen in Files.
+
+`.rounded`: Only applies to Gtk.Window. Used to give windows rounded bottom corners. This **does not** crop/mask window contents
 
 `.secondary-toolbar`: Used in Midori's Bookmarks bar.
 
