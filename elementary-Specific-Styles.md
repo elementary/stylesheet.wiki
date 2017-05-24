@@ -12,7 +12,7 @@ There are a few elementary-specific style elements. They are as follows:
 
 ## granite-widgets.css 
 
-`GraniteWidgetsWelcome`: Granite Welcome widget as seen in Scratch, Photos, Noise.
+`.welcome`: Granite Welcome widget as seen in Scratch, Photos, Noise.
 
 `.back-button`: Shaped back buttons as seen in Switchboard
 
