@@ -1,3 +1,6 @@
+**This documentation is now provided [on Valadoc.org](https://valadoc.org/granite/Granite.html)**
+
+---
 There are a few elementary-specific style elements. They are as follows:
 
 ## gtk-widgets.css
