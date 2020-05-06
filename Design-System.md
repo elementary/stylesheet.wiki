@@ -4,9 +4,9 @@
 
 Internally, the elementary stylesheet has multiple shadow elevation levels. The higher the level, the "higher" (or closer to the user) the element is. Thus, its shadows are larger. As shadow level goes down, the element gets further from the user and the light source (and closer to the desktop), so shadows get smaller.
 
-<!--
-We also use multiple background levels, though these don't map as perfectly to elevation. Lower background levels are lighter and higher are darker. Oftentimes this coincides with elevation (i.e. with buttons being raised), though some text-related elements are inset while still being a higher (lighter) background level.
--->
+## Background Levels
+
+We also use multiple background levels. You can think of this the conceptual "distance" from the content: content has a low background level, while related sidebars have a higher background level, and titlebars have the highest background level. Implementation-wise, lower background levels are lighter and higher are darker.
 
 ## Transient Elements
 
